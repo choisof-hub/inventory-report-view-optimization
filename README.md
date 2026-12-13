@@ -169,10 +169,8 @@ VIEW作成後は、必要な在庫一覧を
 ├── README.md
 ├── sql/
 │   └── create_inventory_stock_view.sql
-├── sample/
-│   └── sample_inventory_report.xlsx
-└── docs/
-    └── anonymization_policy.md
+└──  sample/
+    └── sample_inventory_report.xlsx 
 ```
 
 ---
